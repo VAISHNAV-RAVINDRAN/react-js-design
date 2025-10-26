@@ -2,37 +2,47 @@
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+:root {
+  --neo-bg: #2d2d2d;
+  --neo-dark: rgba(0, 0, 0, 0.55);
+  --neo-light: rgba(255, 255, 255, 0.03);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.neo-pill {
+  background: var(--neo-bg);
+  border-radius: 9999px;
+  box-shadow: 6px 6px 14px var(--neo-dark), -6px -6px 14px var(--neo-light);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.neo-btn {
+  background: linear-gradient(180deg, #4b4b4b, #3b3b3b);
+  color: #fff;
+  border-radius: 10px;
+  box-shadow: 6px 6px 14px var(--neo-dark), -6px -6px 14px var(--neo-light);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+.neo-btn:active {
+  transform: translateY(1px) scale(0.995);
 }
 
-.App-link {
-  color: #61dafb;
+.neo-circle {
+  background: #383838;
+  border-radius: 9999px;
+  box-shadow: 6px 6px 12px var(--neo-dark), -6px -6px 12px var(--neo-light);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.neo-circle:active {
+  transform: scale(0.97);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.neo-inset {
+  background: var(--neo-bg);
+  border-radius: 8px;
+  box-shadow: inset 6px 6px 12px var(--neo-dark), inset -6px -6px 12px var(--neo-light);
+}
+.neo-hover {
+  transition: transform 0.2s ease-out;
+}
+.neo-hover:hover {
+  transform: translateY(-4px);
 }
